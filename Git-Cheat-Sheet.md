@@ -30,8 +30,8 @@ If you have accidentally changed a file and want to revert it back to the origin
 
 To see the changed and untracked files in the git workspace:
 
-git status
+`git status`
 
 To see the differences in a changed file:
 
-git diff FILENAME
+`git diff FILENAME`
