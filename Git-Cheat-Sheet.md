@@ -16,7 +16,7 @@ To add with local changes to a list of files to be uploaded to the repository (i
 
 To commit these added files to a local (this computer) branch in this repository:
 
-`git commit -m "Message about changes made."`
+`git commit -m "BRANCHNAME Message about changes made."`
 
 To push added and committed files to the remote (server) repository on the current branch:
 
